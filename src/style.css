@@ -1,0 +1,70 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+ul {
+    list-style: none;
+    width: 100%;
+    max-width: 1250px;
+    margin: 0 auto;
+    padding: 16px;
+
+    display: grid;
+    grid-gap: 8px;
+}
+
+img {
+    display: block;
+    width: 100%;
+}
+
+.price {
+    font-weight: bold;
+    font-size: larger;
+}
+
+.zapatilla-name {
+    font-size: large;
+}
+
+/* menys de 320px d'amplada */
+@media (max-width: 319px) {
+    ul {
+        grid-auto-flow: row;
+        grid-template-columns: auto;
+    }
+}
+
+/* entre 320px i 768px d'amplada */
+@media (min-width: 320px) and (max-width: 767px){
+    ul {
+        grid-auto-flow: row;
+        grid-template-columns: repeat(2, auto);
+    }
+}
+
+/* entre 768px i 960px d'amplada */
+@media (min-width: 768px) and (max-width: 959px) {
+    ul {
+        display: grid;
+        grid-template-columns: repeat(3, auto);
+    }
+}
+
+/* a partir de 960px d'amplada */
+@media (min-width: 960px) {
+    ul {
+        grid-auto-flow: row;
+        grid-template-columns: repeat(4, auto);
+    }
+
+    img {
+        max-height: 766px;
+        max-width: 766px;
+    }
+}
